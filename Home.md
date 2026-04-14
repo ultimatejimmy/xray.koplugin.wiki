@@ -2,7 +2,6 @@
 
 *Note: This is a fork of the original plugin by [0zd3m1r/koreader-xray-plugin](https://github.com/0zd3m1r/koreader-xray-plugin).*
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-KOReader-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-yellow.svg)
 
@@ -22,5 +21,3 @@ The prompts are designed to be spoiler-free based on your current reading progre
 ## Setup
 
 [Get Started](https://github.com/ultimatejimmy/koreader-xray-plugin/wiki/Get-Started)
-
-
