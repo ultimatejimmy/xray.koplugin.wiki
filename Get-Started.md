@@ -35,7 +35,7 @@ You can access the plugin through the standard top menu (**Menu → X-Ray**) or 
 
 ## *Configuration (Optional)
 
-If you prefer to configure the plugin manually instead of using the UI, you can create an `xray.koplugin/config.lua` file:
+If you prefer to configure the plugin manually instead of using the UI, you can edit the `xray.koplugin/config.lua` file:
 
 ```lua
 return {
