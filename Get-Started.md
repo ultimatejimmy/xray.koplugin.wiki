@@ -1,6 +1,6 @@
 ### 1. Installation
 
-Download the latest release, extract it, and copy the `xray.koplugin` folder to your KOReader plugins directory (`~/.config/koreader/plugins/`) and restart KOReader.
+Download the [latest release](https://github.com/ultimatejimmy/koreader-xray-plugin/releases), extract it, and copy the `xray.koplugin` folder to your KOReader plugins directory (`~/.config/koreader/plugins/`) and restart KOReader.
 
 ### 2. Get an API Key
 
@@ -15,12 +15,12 @@ You'll need an API key to generate the data. **Google Gemini** is highly recomme
 
 1. Open any book in KOReader.
 2. Navigate to **Menu → X-Ray → AI Settings**.
-3. Select **Google Gemini API Key** and paste your key.
+3. Select **Google Gemini API Key** and paste your key.*
 
 ### 4. Fetch Data
 
 1. Go to **Menu → X-Ray → Fetch AI Data**.
-2. Wait about 10-15 seconds for the API to analyze the text.
+2. Wait about 30-60 seconds for the API to analyze the text.
 3. Once it's done, you can access all the X-Ray features offline.
 
 ## Usage
@@ -31,10 +31,9 @@ You can access the plugin through the standard top menu (**Menu → X-Ray**) or 
 - **Characters:** View all characters, search for specific ones, or filter by who appears in the current chapter.
 - **Timeline:** View a chronological list of major events.
 - **Historical Figures:** See real-world people mentioned in the book and their historical context.
-- **My Character Notes:** Add or edit personal notes for specific characters.
 - **Clear Cache:** Deletes the downloaded data for the current book so you can re-fetch it.
 
-## Configuration (Optional)
+## *Configuration (Optional)
 
 If you prefer to configure the plugin manually instead of using the UI, you can create an `xray.koplugin/config.lua` file:
 
