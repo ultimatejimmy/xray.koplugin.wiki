@@ -1,0 +1,27 @@
+# KOReader X-Ray Plugin
+
+This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track characters, build plot timelines, and provide historical context while you read.
+
+[Screenshot Placeholder: Plugin Hero Image / Main Menu]
+
+## What it does
+
+- **AI-Powered Insights**: Hook it up to Google Gemini or OpenAI ChatGPT to scan your books.
+- **Character Tracking**: View bios and roles so you never forget who someone is.
+- **Plot Timeline**: Keeps track of major events chapter by chapter.
+- **Historical Context**: Pulls real-world info for historical figures and locations.
+- **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
+- **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
+- **Multilingual**: Works in English, Spanish, Portuguese, and Turkish.
+
+## Navigation
+
+- **[Get Started](Get-Started)**: How to install it and set up your API keys.
+- **[Core Features](Core-Features)**: A deeper look at Characters, Timeline, and other tools.
+- **[AI Providers & Models](AI-Providers-and-Models)**: Details on using Gemini vs ChatGPT.
+- **[Spoiler Protection](Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
+- **[Advanced Usage](Advanced-Usage)**: Gestures, text selection lookups, and editing config files.
+
+---
+
+If you run into any issues or have ideas for new features, feel free to open an issue on [GitHub](https://github.com/ultimatejimmy/koreader-xray-plugin).
