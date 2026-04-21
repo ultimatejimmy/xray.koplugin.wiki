@@ -24,4 +24,4 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 
 ---
 
-If you run into any issues or have ideas for new features, feel free to open an issue on [GitHub](https://github.com/ultimatejimmy/koreader-xray-plugin).
+If you run into any issues or have ideas for new features, feel free to open an issue on [GitHub](https://github.com/ultimatejimmy/koreader-xray-plugin/issues).
