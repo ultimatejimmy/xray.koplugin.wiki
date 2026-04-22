@@ -16,11 +16,11 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 
 ## Navigation
 
-- **[Get Started](Get-Started)**: How to install it and set up your API keys.
-- **[Core Features](Core-Features)**: A deeper look at Characters, Timeline, and other tools.
-- **[Fetching](Fetching)**: How data gets into the plugin — manual fetch, merge updates, and auto-fetching.
-- **[AI Providers & Models](AI-Providers-and-Models)**: Details on using Gemini vs ChatGPT.
-- **[Spoiler Protection](Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
+- **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
+- **[Core Features](2.-Core-Features)**: A deeper look at Characters, Timeline, and other tools.
+- **[Fetching](5.-Fetching)**: How data gets into the plugin — manual fetch, merge updates, and auto-fetching.
+- **[AI Providers & Models](3.-AI-Providers-&-Models)**: Details on using Gemini vs ChatGPT.
+- **[Spoiler Protection](4.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
 - **[Advanced Usage](Advanced-Usage)**: Gestures, text selection lookups, and editing config files.
 
 ---
