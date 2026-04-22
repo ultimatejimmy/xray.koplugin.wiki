@@ -29,7 +29,7 @@ return {
 }
 ```
 
-Note: Other settings like model selection and spoiler preferences are managed through the on-screen menu and stored in a separate `settings.json` file.
+Note: Other settings like model selection and spoiler preferences are managed through the on-screen menu and stored in a separate `settings.json` file outside the plugin folder, so your settings will persist even if you uninstall and reinstall the plugin.
 
 ## Maintenance Tools
 
