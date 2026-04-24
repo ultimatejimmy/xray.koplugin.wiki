@@ -37,3 +37,15 @@ Under the Maintenance menu, you'll find a few useful utilities:
 
 - **Clear Cache**: Sometimes the AI gets confused or returns weird data. Hit this to wipe the saved file for your current book and start fresh.
 - **Troubleshooting**: If things aren't working right, take a look at the `xray.log` file in the plugin folder. It usually points directly to whatever is going wrong.
+
+## Adding New Languages
+
+The plugin natively supports 8 languages (English, German, French, Spanish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese). If your language isn't supported yet, you can request it and we can add additional languages, or you can easily add it yourself! The plugin requires two separate translation files:
+
+1.  **UI Strings (`languages/<lang>.po`)**: This handles the buttons, menus, and messages. You can use `en.po` as a template and translate the `msgstr` values.
+2.  **AI Prompts (`prompts/<lang>.lua`)**: This is crucial because it tells the AI to provide descriptions and summaries in your language. Without this, the AI may respond in English even if the UI is localized.
+
+Once you've created these files, the plugin will automatically detect them in the **Menu → X-Ray → Language** settings. 
+
+We welcome pull requests for new languages!
+

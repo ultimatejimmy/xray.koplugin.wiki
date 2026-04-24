@@ -12,7 +12,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Historical Context**: Pulls real-world info for historical figures and locations.
 - **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in English, Spanish, Portuguese, and Turkish.
+- **Multilingual**: Works in English, German, French, Spanish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese.
 
 ## Navigation
 
