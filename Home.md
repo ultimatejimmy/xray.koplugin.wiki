@@ -2,8 +2,6 @@
 
 This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track characters, build plot timelines, and provide historical context while you read.
 
-[Screenshot Placeholder: Plugin Hero Image / Main Menu]
-
 ## What it does
 
 - **AI-Powered Insights**: Hook it up to Google Gemini or OpenAI ChatGPT to scan your books.
