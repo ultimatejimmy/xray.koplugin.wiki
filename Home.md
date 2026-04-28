@@ -10,15 +10,16 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Character Tracking**: View bios and roles so you never forget who someone is.
 - **Plot Timeline**: Keeps track of major events chapter by chapter.
 - **Historical Context**: Pulls real-world info for historical figures and locations.
+- **Mention Scanning**: Find every occurrence of a character or location with page numbers and snippets.
 - **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in English, German, French, Spanish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese.
+- **Multilingual**: Works in 9 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, and Simplified Chinese.
 
 ## Navigation
 
 - **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
 - **[Core Features](2.-Core-Features)**: A deeper look at Characters, Timeline, and other tools.
-- **[Fetching](5.-Fetching)**: How data gets into the plugin — manual fetch, merge updates, and auto-fetching.
+- **[Fetching](5.-Fetching)**: How data gets into the plugin — manual fetch, merge updates, auto-fetching, and targeted inline fetching.
 - **[AI Providers & Models](3.-AI-Providers-&-Models)**: Details on using Gemini vs ChatGPT.
 - **[Spoiler Protection](4.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
 - **[Advanced Usage](Advanced-Usage)**: Gestures, text selection lookups, and editing config files.
