@@ -2,8 +2,6 @@
 
 This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track characters, build plot timelines, and provide historical context while you read.
 
-[Screenshot Placeholder: Plugin Hero Image / Main Menu]
-
 ## What it does
 
 - **AI-Powered Insights**: Hook it up to Google Gemini or OpenAI ChatGPT to scan your books.
@@ -11,18 +9,18 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Linked Entries**: Automatically connect related characters and locations through smart cross-referencing.
 - **Plot Timeline**: Keeps track of major events chapter by chapter.
 - **Historical Context**: Pulls real-world info for historical figures and locations.
-- **Mention Scanning**: Find every occurrence of a character or location throughout the book for quick navigation.
+- **Mention Scanning**: Find every occurrence of a character or location throughout the book for quick navigation, complete with page numbers and context snippets.
 - **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
 - **Auto Fetching**: Automatically fetches data in the background when you get to a new chapter.
 - **X-Ray Mode & Inline Fetching**: Get instant lookups via dictionary popups; missing entries can be fetched on-the-fly.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, and Simplified Chinese.
+- **Multilingual**: Works in 9 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, and Simplified Chinese.
 
 ## Navigation
 
 - **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
 - **[Core Features](2.-Core-Features)**: A deeper look at Characters, Timeline, and other tools.
-- **[Fetching](5.-Fetching)**: How data gets into the plugin — manual fetch, merge updates, and auto-fetching.
+- **[Fetching](5.-Fetching)**: How data gets into the plugin — manual fetch, merge updates, auto-fetching, and targeted inline fetching.
 - **[AI Providers & Models](3.-AI-Providers-&-Models)**: Details on using Gemini vs ChatGPT.
 - **[Spoiler Protection](4.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
 - **[Advanced Usage](Advanced-Usage)**: Gestures, text selection lookups, and editing config files.
