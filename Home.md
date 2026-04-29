@@ -8,11 +8,15 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 
 - **AI-Powered Insights**: Hook it up to Google Gemini or OpenAI ChatGPT to scan your books.
 - **Character Tracking**: View bios and roles so you never forget who someone is.
+- **Linked Entries**: Automatically connect related characters and locations through smart cross-referencing.
 - **Plot Timeline**: Keeps track of major events chapter by chapter.
 - **Historical Context**: Pulls real-world info for historical figures and locations.
+- **Mention Scanning**: Find every occurrence of a character or location throughout the book for quick navigation.
 - **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
+- **Auto Fetching**: Automatically fetches data in the background when you get to a new chapter.
+- **X-Ray Mode & Inline Fetching**: Get instant lookups via dictionary popups; missing entries can be fetched on-the-fly.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in English, German, French, Spanish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese.
+- **Multilingual**: Works in English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, and Simplified Chinese.
 
 ## Navigation
 
