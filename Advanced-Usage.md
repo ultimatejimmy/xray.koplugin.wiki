@@ -7,7 +7,7 @@ If you want to dig a bit deeper into what the plugin can do, here are a few extr
 You can tie the X-Ray menu to any of KOReader's gestures (like corner taps or edge swipes):
 1. Go to **Menu → Settings → Taps and Gestures → Gesture Manager**.
 2. Pick whatever gesture you prefer.
-3. Look for **X-Ray Quick Menu** or **X-Ray Characters** in the action list and assign it.
+3. Look for **X-Ray Quick Menu** under **General** in the action list and assign it.
 
 ## Manual Config Editing
 
