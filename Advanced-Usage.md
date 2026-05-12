@@ -52,6 +52,7 @@ Note: Other settings like model selection and spoiler preferences are managed th
 Under the Maintenance menu, you'll find a few useful utilities:
 
 - **Clear Cache**: Sometimes the AI gets confused or returns weird data. Hit this to wipe the saved file for your current book and start fresh.
+- **Beta Channel**: Opt into pre-release builds to test the latest features before they are officially released.
 - **Troubleshooting**: If things aren't working right, take a look at the `xray.log` file in the plugin folder. It usually points directly to whatever is going wrong.
 
 ## Adding New Languages
