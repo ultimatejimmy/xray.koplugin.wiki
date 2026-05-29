@@ -57,7 +57,7 @@ Under the Maintenance menu, you'll find a few useful utilities:
 
 ## Adding New Languages
 
-The plugin natively supports 8 languages (English, German, French, Spanish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese). If your language isn't supported yet, you can request it and we can add additional languages, or you can easily add it yourself! The plugin requires two separate translation files:
+The plugin natively supports 11 languages (English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, and Hungarian). If your language isn't supported yet, you can request it and we can add additional languages, or you can easily add it yourself! The plugin requires two separate translation files:
 
 1.  **UI Strings (`languages/<lang>.po`)**: This handles the buttons, menus, and messages. You can use `en.po` as a template and translate the `msgstr` values.
 2.  **AI Prompts (`prompts/<lang>.lua`)**: This is crucial because it tells the AI to provide descriptions and summaries in your language. Without this, the AI may respond in English even if the UI is localized.
