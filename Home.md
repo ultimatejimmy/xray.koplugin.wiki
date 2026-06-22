@@ -7,7 +7,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 ## What it does
 
 - **AI-Powered Insights**: Supports Google Gemini, OpenAI, **DeepSeek**, **Claude**, and **Custom API** providers (like OpenRouter).
-- **Character Tracking**: View bios and roles. Supports **Merging Duplicates** with AI-consolidated summaries.
+- **Character Tracking**: View bios and roles. Supports manual or automated **Merging Duplicates** with AI suggestions and consolidated summaries.
 - **Series Context**: Automatically detects books in a series (Book 2+) and fetches a recap of previous books to populate characters, locations, and timeline data.
 - **Customizable Detail**: Choose between short or long AI descriptions.
 - **Linked Entries**: Automatically connect related characters and locations through smart cross-referencing.
@@ -16,9 +16,9 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Mention Scanning**: Find every occurrence of a character or location throughout the book for quick navigation, complete with page numbers and context snippets.
 - **Spoiler Protection**: "Spoiler-free" mode only reads up to your current page so future twists aren't ruined.
 - **Auto Fetching**: Automatically fetches data in the background when you get to a new chapter.
-- **X-Ray Mode & Inline Fetching**: Get instant lookups via dictionary popups; missing entries can be fetched on-the-fly.
+- **X-Ray Mode & Inline Fetching**: Get instant lookups via inline footnote-style popups or traditional layouts; missing entries can be fetched on-the-fly.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in 12 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, and **Polish**.
+- **Multilingual**: Works in 13 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, **Polish**, and **Indonesian**.
 
 ## Navigation
 
