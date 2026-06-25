@@ -37,11 +37,13 @@ return {
     custom1_api_key  = "",   -- Your API key for this endpoint
     custom1_endpoint = "",   -- e.g., "https://openrouter.ai/api/v1/chat/completions"
     custom1_model    = "",   -- e.g., "google/gemini-2.5-pro"
+    custom1_format   = "",   -- optional: "openai" or "anthropic" (default: auto-detected from endpoint)
 
     -- Custom API slot 2 (e.g., a local Ollama server)
     custom2_api_key  = "",
     custom2_endpoint = "",   -- e.g., "http://localhost:11434/v1/chat/completions"
     custom2_model    = "",   -- e.g., "llama3"
+    custom2_format   = "",   -- optional: "openai" or "anthropic" (default: auto-detected from endpoint)
 }
 ```
 
@@ -52,8 +54,9 @@ Note: Other settings like model selection and spoiler preferences are managed th
 Under the Maintenance menu, you'll find a few useful utilities:
 
 - **Clear Cache**: Sometimes the AI gets confused or returns weird data. Hit this to wipe the saved file for your current book and start fresh.
+- **View Log**: Opens the plugin's `xray.log` file in a scrollable viewer directly inside KOReader — no file manager needed. The viewer automatically scrolls to the bottom so the most recent entries are immediately visible. This is the fastest way to see what the plugin is doing or to diagnose a problem.
+- **Clear Logs**: Deletes both the current log (`xray.log`) and its backup (`xray.log.old`). Useful if you want a clean slate before reproducing an issue. The log is also rotated automatically once it exceeds 512 KB, so it won't grow unbounded even if you never manually clear it.
 - **Beta Channel**: Opt into pre-release builds to test the latest features before they are officially released.
-- **Troubleshooting**: If things aren't working right, take a look at the `xray.log` file in the plugin folder. It usually points directly to whatever is going wrong.
 
 ## Adding New Languages
 

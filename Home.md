@@ -18,7 +18,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Auto Fetching**: Automatically fetches data in the background when you get to a new chapter.
 - **X-Ray Mode & Inline Fetching**: Get instant lookups via inline footnote-style popups or traditional layouts; missing entries can be fetched on-the-fly.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in 13 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, **Polish**, and **Indonesian**.
+- **Multilingual**: Works in 14 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, **Polish**, **Indonesian**, and **Arabic**.
 
 ## Navigation
 
