@@ -5,7 +5,7 @@ If you want to dig a bit deeper into what the plugin can do, here are a few extr
 ## Gestures
 
 You can tie the X-Ray menu to any of KOReader's gestures (like corner taps or edge swipes):
-1. Go to **Menu → Settings → Taps and Gestures → Gesture Manager**.
+1. Go to **Tools Menu → Settings → Taps and Gestures → Gesture Manager**.
 2. Pick whatever gesture you prefer.
 3. Look for **X-Ray Quick Menu** under **General** in the action list and assign it.
 
@@ -65,5 +65,5 @@ The plugin natively supports 13 languages (English, German, French, Spanish, Bra
 1.  **UI Strings (`languages/<lang>.po`)**: This handles the buttons, menus, and messages. You can use `en.po` as a template and translate the `msgstr` values.
 2.  **AI Prompts (`prompts/<lang>.lua`)**: This is crucial because it tells the AI to provide descriptions and summaries in your language. Without this, the AI may respond in English even if the UI is localized.
 
-Once you've created these files, the plugin will automatically detect them in the **Menu → X-Ray → Language** settings. 
+Once you've created these files, the plugin will automatically detect them in the **Tools Menu → X-Ray → Language** settings. 
 
