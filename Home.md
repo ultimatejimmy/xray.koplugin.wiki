@@ -8,7 +8,8 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 
 - **AI-Powered Insights**: Supports Google Gemini, OpenAI, **DeepSeek**, **Claude**, and **Custom API** providers (like OpenRouter).
 - **Character Tracking**: View bios and roles. Supports manual or automated **Merging Duplicates** with AI suggestions and consolidated summaries.
-- **Series Context**: Automatically detects books in a series (Book 2+) and fetches a recap of previous books to populate characters, locations, and timeline data.
+- **Glossary & Terminology**: Tracks special terms, items, factions, or concepts unique to the book's world (such as magic systems or sci-fi jargon).
+- **Series Context**: Automatically detects books in a series (Book 2+) and fetches a recap of previous books to populate characters, locations, terms, and timeline data.
 - **Customizable Detail**: Choose between short or long AI descriptions.
 - **Linked Entries**: Automatically connect related characters and locations through smart cross-referencing.
 - **Plot Timeline**: Keeps track of major events chapter by chapter.
