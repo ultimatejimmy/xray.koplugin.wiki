@@ -60,6 +60,17 @@ For advanced users, you can configure up to two custom API providers (e.g., **Op
 
 ---
 
+## Maintenance & Logs
+
+Under the Maintenance menu (**Tools Menu → X-Ray → Maintenance**), you'll find several useful utilities:
+
+- **Clear Cache**: If the AI gets confused or returns weird data, hit this to wipe the saved file for your current book and start fresh.
+- **View Log**: Opens the plugin's `xray.log` file in a scrollable viewer directly inside KOReader — no file manager needed. The viewer automatically scrolls to the bottom so the most recent entries are immediately visible. This is the fastest way to see what the plugin is doing or to diagnose a problem.
+- **Clear Logs**: Deletes both the current log (`xray.log`) and its backup (`xray.log.old`). Useful if you want a clean slate before reproducing an issue. The log is also rotated automatically once it exceeds 512 KB, so it won't grow unbounded even if you never manually clear it.
+- **Beta Channel**: Opt into pre-release builds to test the latest features before they are officially released.
+
+---
+
 ## Related Pages
 
 - **[AI Providers & Models](5.-AI-Providers-&-Models)** — details on the supported model providers and reasoning settings.

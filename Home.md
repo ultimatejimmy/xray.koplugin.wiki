@@ -26,11 +26,11 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
 - **[Core Content & Features](2.-Core-Features)**: A look at Characters, Timeline, Glossary, and Series recap.
 - **[Lookups & Navigation](3.-Lookups-&-Navigation)**: In-text lookups, footnote popup UI, Gestures, and Mention scanning.
-- **[Data Management & Settings](4.-Data-Management)**: Merging duplicates, verbosity settings, logs, and updates.
+- **[Data Management & Settings](4.-Data-Management)**: Merging duplicates, verbosity settings, and language localization.
 - **[AI Providers & Models](5.-AI-Providers-&-Models)**: Details on supported APIs, models, and reasoning effort.
 - **[Spoiler Protection](6.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
 - **[Fetching Data](7.-Fetching)**: Guide to initial fetching, background auto-updates, and targeted fetching.
-- **[Advanced Configuration](Advanced-Usage)**: Custom endpoints, config files, formats, and headers.
+- **[Advanced Configuration & Maintenance](Advanced-Usage)**: Custom endpoints, config files, formats, logs, and maintenance tools.
 
 ---
 
