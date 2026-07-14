@@ -20,7 +20,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **X-Ray Mode & Inline Fetching**: Get instant lookups via inline footnote-style popups or traditional layouts; missing entries can be fetched on-the-fly.
 - **Unit Conversion**: Automatically scans books for measurements (length, weight/mass, temperature, volume, speed, area) and displays metric or imperial conversions in inline tooltips.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
-- **Multilingual**: Works in 14 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, **Polish**, **Indonesian**, and **Arabic**.
+- **Multilingual**: Works in 17 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, Polish, Indonesian, Arabic, Italian, Serbian, and **Japanese**.
 
 ## Navigation
 
