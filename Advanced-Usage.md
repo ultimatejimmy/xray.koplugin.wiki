@@ -73,5 +73,5 @@ Under the Maintenance menu (**Tools Menu → X-Ray → Maintenance**), you'll fi
 
 ## Related Pages
 
-- **[AI Providers & Models](5.-AI-Providers-&-Models)** — details on the supported model providers and reasoning settings.
-- **[Data Management & Settings](4.-Data-Management)** — settings available in the UI for database management, languages, and updates.
+- **[AI Providers & Models](6.-AI-Providers-&-Models)** — details on the supported model providers and reasoning settings.
+- **[Data Management & Settings](5.-Data-Management)** — settings available in the UI for database management, languages, and updates.
