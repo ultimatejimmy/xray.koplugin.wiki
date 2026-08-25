@@ -7,6 +7,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 ## What it does
 
 - **AI-Powered Insights**: Supports Google Gemini, OpenAI, **DeepSeek**, **Claude**, and **Custom API** providers (like OpenRouter).
+- **Phone & PC Quick Setup**: Set API keys in seconds via QR code scanning or web browser with end-to-end zero-knowledge encryption, completely eliminating on-screen e-ink typing.
 - **Character Tracking**: View bios and roles. Supports manual or automated **Merging Duplicates** with AI suggestions and consolidated summaries.
 - **Glossary & Terminology**: Tracks special terms, items, factions, or concepts unique to the book's world (such as magic systems or sci-fi jargon).
 - **Series Context**: Automatically detects books in a series (Book 2+) and fetches a recap of previous books to populate characters, locations, terms, and timeline data.
@@ -25,6 +26,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 ## Navigation
 
 - **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
+- **[API Key Setup Options](API-Key-Setup-Options)**: Comprehensive guide to all 5 methods of entering API keys (Phone/PC, QR code, Wi-Fi, text file drop, and on-screen).
 - **[Core Content & Features](2.-Core-Features)**: A look at Characters, Timeline, Glossary, and Series recap.
 - **[Lookups & Navigation](3.-Lookups-&-Navigation)**: In-text lookups, footnote popup UI, Gestures, and Mention scanning.
 - **[Data Management & Settings](4.-Data-Management)**: Merging duplicates, verbosity settings, and language localization.
