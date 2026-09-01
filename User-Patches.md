@@ -35,6 +35,17 @@ When reading, recognized names and terms are subtly underlined. Tapping an under
 
 #### Installation
 
+##### Option A: Install via Storefront (Recommended)
+
+If you use the [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) plugin manager for KOReader, you can download and install community user patches directly on your device:
+
+1. Open KOReader and navigate to **Tools Menu (wrench icon) → Storefront**.
+2. Go to the **User Patches** section or search for **Entity Footnotes** / **X-Ray Patch**.
+3. Tap **Install** (Storefront automatically places `2-xray-entity-footnotes.lua` into your `patches/` directory).
+4. Restart KOReader when prompted.
+
+##### Option B: Manual Installation
+
 1. Download the latest [`2-xray-entity-footnotes.lua`](https://github.com/Dukko/xray-patch/releases/latest) from the [Dukko/xray-patch Releases](https://github.com/Dukko/xray-patch/releases) page (or grab it from the `patches/` folder in the repository).
 2. Copy the file into your device's KOReader patches directory:
    - **Linux / Android / Kobo / Kindle**: `koreader/patches/2-xray-entity-footnotes.lua` (or `koreader/settings/patches/` depending on your KOReader folder layout).
@@ -55,11 +66,11 @@ KOReader executes Lua scripts located in the `patches/` folder in alphanumeric o
 
 ### Managing Patches
 
-| Action | Steps |
-|---|---|
-| **Install** | Place the `.lua` patch script into the `koreader/patches/` folder and restart KOReader. |
-| **Update** | Overwrite the existing patch file in `koreader/patches/` with the updated release and restart. |
-| **Disable / Remove** | Delete the `.lua` file from `koreader/patches/` (or rename its extension to `.lua.disabled`) and restart KOReader. |
+| Action | Via Storefront | Manual Method |
+|---|---|---|
+| **Install** | Browse to the patch in Storefront and tap **Install**. | Place the `.lua` patch script into `koreader/patches/` and restart KOReader. |
+| **Update** | Check the updates section in Storefront and tap **Update**. | Overwrite the existing patch file in `koreader/patches/` with the new version and restart. |
+| **Disable / Remove** | Toggle or remove the patch in Storefront. | Delete the `.lua` file from `koreader/patches/` (or rename to `.lua.disabled`) and restart KOReader. |
 
 ---
 
