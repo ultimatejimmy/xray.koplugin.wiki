@@ -60,6 +60,25 @@ For advanced users, you can configure up to two custom API providers (e.g., **Op
 
 ---
 
+## KOReader Dispatcher Actions & Hardware Keys
+
+The plugin registers full Dispatcher actions, enabling you to bind physical hardware buttons, custom key events, or multi-touch gestures to specific X-Ray features via KOReader's **Gesture Manager** or **Key Mapping**:
+
+| Dispatcher Action ID | Action Title | Target View |
+|---|---|---|
+| `xray_quick_menu` | `X-Ray: Quick Menu` | Opens X-Ray Quick Menu overlay |
+| `xray_full_menu` | `X-Ray: Full Menu` | Opens full X-Ray multi-tab menu |
+| `xray_characters` | `X-Ray: Characters` | Jumps directly to Characters list |
+| `xray_locations` | `X-Ray: Locations` | Jumps directly to Locations list |
+| `xray_terms` | `X-Ray: Glossary & Terms` | Jumps directly to Glossary & Terms |
+| `xray_timeline` | `X-Ray: Plot Timeline` | Jumps directly to Timeline view |
+| `xray_historical_figures` | `X-Ray: Historical Figures` | Jumps directly to Historical Figures |
+| `xray_open_image_gallery` | `X-Ray: Images & Maps` | Opens the full Image Gallery |
+| `xray_scan_units` | `X-Ray: Scan Units` | Triggers immediate unit scan on current book |
+| `xray_toggle_unit_converter` | `X-Ray: Toggle Unit Converter` | Toggles unit underline rendering on/off |
+
+---
+
 ## Maintenance & Logs
 
 Under the Maintenance menu (**Tools Menu → X-Ray → Maintenance**), you'll find several useful utilities:

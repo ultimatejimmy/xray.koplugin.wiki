@@ -34,6 +34,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **[Spoiler Protection](7.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers.
 - **[Fetching Data](8.-Fetching)**: Guide to initial fetching, background auto-updates, and targeted fetching.
 - **[Advanced Configuration & Maintenance](Advanced-Usage)**: Custom endpoints, config files, formats, logs, and maintenance tools.
+- **[Community User Patches](User-Patches)**: Add-ons and KOReader user patches (e.g., Entity Footnotes in-text underlines).
 
 ---
 
