@@ -20,6 +20,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **Auto Fetching**: Automatically fetches data in the background when you get to a new chapter.
 - **X-Ray Mode & Inline Fetching**: Get instant lookups via inline footnote-style popups or traditional layouts; missing entries can be fetched on-the-fly.
 - **Unit Conversion**: Automatically scans books for measurements (length, weight/mass, temperature, volume, speed, area) and displays metric or imperial conversions in inline tooltips.
+- **Images & Maps Gallery**: Browse illustrations, maps, and schematics in Mosaic, Grid, or List views. Features full-screen zoom, 360° rotation, color inversion for dark maps, background minimization, and cross-book series reference maps.
 - **Offline First**: You only need internet to fetch the data initially. After that, it's saved locally.
 - **Multilingual**: Works in 17 languages, including English, German, French, Spanish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Dutch, Hungarian, Polish, Indonesian, Arabic, Italian, Serbian, and **Japanese**.
 
@@ -27,7 +28,7 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 
 - **[Get Started](1.-Get-Started)**: How to install it and set up your API keys.
 - **[API Key Setup Options](2.-API-Key-Setup-Options)**: Comprehensive guide to all 5 methods of entering API keys (Phone/PC, QR code, Wi-Fi, text file drop, and on-screen).
-- **[Core Content & Features](3.-Core-Features)**: A look at Characters, Timeline, Glossary, and Series recap.
+- **[Core Content & Features](3.-Core-Features)**: A look at Characters, Timeline, Glossary, Series recap, and Images & Maps.
 - **[Lookups & Navigation](4.-Lookups-&-Navigation)**: In-text lookups, footnote popup UI, Gestures, and Mention scanning.
 - **[Data Management & Settings](5.-Data-Management)**: Merging duplicates, verbosity settings, and language localization.
 - **[AI Providers & Models](6.-AI-Providers-&-Models)**: Details on supported APIs, models, and reasoning effort.
