@@ -81,11 +81,12 @@ The plugin registers full Dispatcher actions, enabling you to bind physical hard
 
 ## Maintenance & Logs
 
-Under the Maintenance menu (**Tools Menu → X-Ray → Maintenance**), you'll find several useful utilities:
+Under the Maintenance menu (**Tools Menu → X-Ray → Settings → Maintenance**), you'll find several useful utilities:
 
-- **Clear Cache**: If the AI gets confused or returns weird data, hit this to wipe the saved file for your current book and start fresh.
+- **Rebuild X-Ray Data (Clean Fetch)**: Purges all cached entities, mentions, and state history for the current book and performs a clean initial fetch from scratch. Useful when switching book modes, changing verbosity levels, or resetting accidental duplicate merges.
+- **Clear Cache**: Wipes the saved cache file for your current book.
 - **View Log**: Opens the plugin's `xray.log` file in a scrollable viewer directly inside KOReader — no file manager needed. The viewer automatically scrolls to the bottom so the most recent entries are immediately visible. This is the fastest way to see what the plugin is doing or to diagnose a problem.
-- **Clear Logs**: Deletes both the current log (`xray.log`) and its backup (`xray.log.old`). Useful if you want a clean slate before reproducing an issue. The log is also rotated automatically once it exceeds 512 KB, so it won't grow unbounded even if you never manually clear it.
+- **Reset All Settings to Default**: Reverts all plugin options to their factory settings.
 - **Beta Channel**: Opt into pre-release builds to test the latest features before they are officially released.
 
 ---
