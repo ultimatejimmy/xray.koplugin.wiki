@@ -33,7 +33,7 @@ return {
     -- Custom API slot 1 (e.g., OpenRouter, any OpenAI-compatible endpoint)
     custom1_api_key  = "",   -- Your API key for this endpoint
     custom1_endpoint = "",   -- e.g., "https://openrouter.ai/api/v1/chat/completions"
-    custom1_model    = "",   -- e.g., "google/gemini-3.6-flash"
+    custom1_model    = "",   -- e.g., "google/gemini-3.8-flash"
     custom1_format   = "",   -- optional: "openai" or "anthropic" (default: auto-detected from endpoint)
 
     -- Custom API slot 2 (e.g., a local Ollama server)
@@ -74,8 +74,7 @@ The plugin registers full Dispatcher actions, enabling you to bind physical hard
 | `xray_timeline` | `X-Ray: Plot Timeline` | Jumps directly to Timeline view |
 | `xray_historical_figures` | `X-Ray: Historical Figures` | Jumps directly to Historical Figures |
 | `xray_open_image_gallery` | `X-Ray: Images & Maps` | Opens the full Image Gallery |
-| `xray_scan_units` | `X-Ray: Scan Units` | Triggers immediate unit scan on current book |
-| `xray_toggle_unit_converter` | `X-Ray: Toggle Unit Converter` | Toggles unit underline rendering on/off |
+| `xray_images` | `X-Ray: Images` | Opens X-Ray Images view |
 
 ---
 
