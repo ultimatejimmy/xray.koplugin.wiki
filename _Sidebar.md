@@ -1,0 +1,12 @@
+- **[Home](Home)**
+- **[1. Get Started](1.-Get-Started)**
+- **[2. API Key Setup Options](2.-API-Key-Setup-Options)**
+- **[3. Core Features](3.-Core-Features)**
+- **[4. Lookups & Navigation](4.-Lookups-&-Navigation)**
+- **[5. Data Management](5.-Data-Management)**
+- **[6. AI Providers & Models](6.-AI-Providers-&-Models)**
+- **[7. Spoiler Protection](7.-Spoiler-Protection)**
+- **[8. Fetching](8.-Fetching)**
+- **[9. Advanced Usage](9.-Advanced-Usage)**
+- **[10. External Data Format](10.-External-Data-Format)**
+- **[11. User Patches](11.-User-Patches)**
