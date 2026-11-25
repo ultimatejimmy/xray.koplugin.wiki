@@ -35,12 +35,14 @@ return {
     custom1_endpoint = "",   -- e.g., "https://openrouter.ai/api/v1/chat/completions"
     custom1_model    = "",   -- e.g., "google/gemini-3.8-flash"
     custom1_format   = "",   -- optional: "openai" or "anthropic" (default: auto-detected from endpoint)
+    custom1_headers  = "",   -- optional: extra HTTP headers, one per line, e.g., "CF-Access-Client-Id: xxx\nCF-Access-Client-Secret: yyy"
 
     -- Custom API slot 2 (e.g., a local Ollama server)
     custom2_api_key  = "",
     custom2_endpoint = "",   -- e.g., "http://localhost:11434/v1/chat/completions"
     custom2_model    = "",   -- e.g., "llama3"
     custom2_format   = "",   -- optional: "openai" or "anthropic" (default: auto-detected from endpoint)
+    custom2_headers  = "",   -- optional: extra HTTP headers, one per line ("Header-Name: value")
 }
 ```
 
@@ -57,6 +59,7 @@ For advanced users, you can configure up to two custom API providers (e.g., **Op
 - **Auto-Format Detection**: The plugin automatically detects Anthropic-compatible endpoints (if the URL contains `/v1/messages` or `/messages`) and formats the request body/headers accordingly. You can also explicitly set `"openai"` or `"anthropic"` in the `customX_format` config key.
 - **Reasoning Models**: If your custom model is a reasoning model (e.g., DeepSeek-R1), toggle **Is Reasoning Model** in the UI to allocate a larger token budget for extended thinking chains.
 - **Provider-Specific Headers**: The plugin automatically includes required attribution headers (like `HTTP-Referer` and `X-Title` for OpenRouter) and required version/authorization headers for Anthropic-compatible endpoints.
+- **Custom HTTP Headers**: If your endpoint sits behind an authenticating gateway or proxy (such as Cloudflare Access), set `custom1_headers` or `custom2_headers` in `xray_config.lua` as a newline-separated string of `Header-Name: value` lines (e.g., `"CF-Access-Client-Id: xxx\nCF-Access-Client-Secret: yyy"`). These headers are applied to every request and connection test for that slot, and are preserved in your config backup across plugin updates.
 
 ---
 
