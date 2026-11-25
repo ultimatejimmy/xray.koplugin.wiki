@@ -35,9 +35,9 @@ This plugin brings Kindle-style X-Ray features to KOReader. It uses AI to track 
 - **[AI Providers & Models](6.-AI-Providers-&-Models)**: Details on supported APIs, models (including GPT-6 Luna), and reasoning effort.
 - **[Spoiler Protection](7.-Spoiler-Protection)**: How the plugin keeps you safe from spoilers, offline prefetch horizons, and extraction guardrails.
 - **[Fetching Data](8.-Fetching)**: Guide to initial fetching, full-book pre-generation, background auto-updates, targeted fetching, and clean rebuilds.
-- **[Advanced Configuration & Maintenance](Advanced-Usage)**: Custom endpoints, config files, formats, logs, and maintenance tools.
-- **[External Data Format (`xray_cache.json`)](External-Data-Format)**: JSON cache schema, position anchors, explicit links, and overwrite protection for third-party connectors.
-- **[Community User Patches](User-Patches)**: Add-ons and KOReader user patches (e.g., Entity Footnotes in-text underlines).
+- **[Advanced Configuration & Maintenance](9.-Advanced-Usage)**: Custom endpoints, config files, formats, logs, and maintenance tools.
+- **[External Data Format (`xray_cache.json`)](10.-External-Data-Format)**: JSON cache schema, position anchors, explicit links, and overwrite protection for third-party connectors.
+- **[Community User Patches](11.-User-Patches)**: Add-ons and KOReader user patches (e.g., Entity Footnotes in-text underlines).
 
 ---
 
